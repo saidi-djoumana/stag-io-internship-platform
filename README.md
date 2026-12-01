@@ -73,3 +73,24 @@ Full application functionality requires a running back-end service.
 - **Academic Year:** 2025–2026
 - **Project Type:** Bachelor's Graduation Project
 - **Team Size:** 2
+
+
+## Application Screenshots
+
+### Student Dashboard
+![Student Dashboard](screenshots/student%20dashboard.png)
+
+### Internship Management
+![Internship Management](screenshots/internship%20management.png)
+
+### Company Dashboard
+![Company Dashboard](screenshots/company%20dashboard.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin%20dashboard.png)
+
+### Registration Page
+![Registration Page](screenshots/registration%20page.png)
+
+### Login Page
+![Login Page](screenshots/login%20page.png)
