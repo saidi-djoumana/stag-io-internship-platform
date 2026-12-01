@@ -47,8 +47,8 @@ This repository contains the front-end implementation of Stag.io. The Laravel ba
 Clone the repository:
 
 ```bash
-git clone https://github.com/saidi-djoumana/stag-io-internship-platfrom.git
-cd stag-io-frontend-vercel
+git clone https://github.com/saidi-djoumana/stag-io-internship-platform.git
+cd stag-io-internship-platform
 ```
 
 Install dependencies:
