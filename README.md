@@ -1,38 +1,75 @@
-# front-end
 
-This template should help get you started developing with Vue 3 in Vite.
+# Stag.io — Internship Management Platform
 
-## Recommended IDE Setup
+## Project Overview
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Stag.io is a web-based platform designed to facilitate internship management and strengthen collaboration between universities, students and enterprises.
 
-## Recommended Browser Setup
+The platform was developed as a Bachelor's graduation project in Computer Science, specializing in Information Technologies, at Abdelhamid Mehri University of Constantine 2 (2025–2026).
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## Project Objectives
 
-## Customize configuration
+- Simplify the internship management process.
+- Facilitate connections between students and enterprises.
+- Centralize internship-related information.
+- Improve communication between academic and professional stakeholders.
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+## Technologies Used
 
-## Project Setup
+| Component | Technologies |
+|-----------|-------------|
+| Front-end | Vue.js, JavaScript, HTML, CSS |
+| Back-end | Laravel |
+| Database | MySQL |
+| Build Tool | Vite |
+| Deployment | Vercel |
+| Version Control | Git, GitHub |
 
-```sh
+## My Contributions
+
+This project was developed collaboratively by a team of two students.
+
+My primary responsibilities included:
+
+- Developing the front-end of the application using Vue.js.
+- Designing and implementing user interfaces.
+- Developing interfaces for different user roles.
+- Integrating the front-end with back-end services.
+- Testing and debugging front-end functionalities.
+- Deploying the front-end application on Vercel.
+
+## Repository Scope
+
+This repository contains the front-end implementation of Stag.io. The Laravel back-end and MySQL database are managed separately.
+
+## Local Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/saidi-djoumana/stag-io-frontend-vercel.git
+cd stag-io-frontend-vercel
+```
+
+Install dependencies:
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+Start the development server:
 
-```sh
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+Full application functionality requires a running back-end service.
 
-```sh
-npm run build
-```
+## Academic Context
+
+- **Institution:** Abdelhamid Mehri University of Constantine 2
+- **Degree:** Bachelor's in Computer Science
+- **Specialization:** Information Technologies
+- **Academic Year:** 2025–2026
+- **Project Type:** Bachelor's Graduation Project
+- **Team Size:** 2
