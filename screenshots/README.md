@@ -1,0 +1,1 @@
+Stag.io application screenshots.
